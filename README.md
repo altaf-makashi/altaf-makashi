@@ -28,12 +28,11 @@ End-to-end NLP pipeline classifying ~10,000 financial complaints into 16 categor
 
 ### 🛠️ Tech Stack
 
-**Languages:** Python, SQL, C++
-**ML/Data:** Pandas, NumPy, Scikit-learn, NLP, ETL Pipelines
-**GenAI/LLM:** LangChain, RAG, Prompt Engineering, Vector Databases
-**Visualization:** Tableau, Power BI, Matplotlib
-
----
+- **Languages:** Python, SQL, C++
+- **ML/Data:** Pandas, NumPy, Scikit-learn, NLP, ETL Pipelines
+- **GenAI/LLM:** LangChain, RAG, Prompt Engineering, Vector Databases
+- **CS Fundamentals:** Data Structures & Algorithms, DBMS, OOP, Operating Systems
+- **Visualization:** Tableau, Power BI, Matplotlib
 
 ### 📫 Connect with me
 
